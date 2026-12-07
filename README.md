@@ -1,6 +1,9 @@
 # Bidirectional Allosteric Control of the CRL4-CRBN E3 Ubiquitin Ligase via the Cryptic Cys287 Switch
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24917653.svg)](https://doi.org/10.5281/zenodo.24917653)
+
 **Author:** Jacob M. Bailey, Independent Researcher (`jacob.michael.bailey@gmail.com`; ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
+**Preprint DOI:** [10.5281/zenodo.24917653](https://doi.org/10.5281/zenodo.24917653)  
 **Preprint:** [CRBN_Cys287_Allosteric_Switch_Preprint.md](CRBN_Cys287_Allosteric_Switch_Preprint.md) | [CRBN_Cys287_Allosteric_Switch_Preprint.pdf](CRBN_Cys287_Allosteric_Switch_Preprint.pdf)  
 **License:** [MIT](LICENSE) | **Citation:** [CITATION.cff](CITATION.cff)
 
