@@ -1,0 +1,306 @@
+{
+  "CRBN": {
+    "ensembl_id": "ENSG00000113851",
+    "approved_name": "cereblon",
+    "pLI": 6.765199739556485e-16,
+    "LOEUF": 1.0716,
+    "oe_lof": 0.8524,
+    "obs_lof": 53,
+    "exp_lof": 62.18,
+    "mis_z": -1.572,
+    "oe_mis": 1.1599,
+    "syn_z": -1.4342,
+    "tractability_positive": [
+      "SM:Approved Drug",
+      "SM:Structure with Ligand",
+      "SM:High-Quality Ligand",
+      "AB:UniProt loc med conf",
+      "PR:Literature",
+      "PR:UniProt Ubiquitination",
+      "PR:Database Ubiquitination",
+      "PR:Half-life Data",
+      "PR:Small Molecule Binder"
+    ],
+    "safety_liabilities_count": 0,
+    "safety_liabilities": [],
+    "associated_diseases_total": 861,
+    "top_associated_diseases": [
+      {
+        "id": "MONDO_0009693",
+        "name": "plasma cell myeloma",
+        "score": 0.7083
+      },
+      {
+        "id": "MONDO_0019502",
+        "name": "autosomal recessive non-syndromic intellectual disability",
+        "score": 0.6089
+      },
+      {
+        "id": "MONDO_0018881",
+        "name": "myelodysplastic syndrome",
+        "score": 0.5716
+      },
+      {
+        "id": "MONDO_0014487",
+        "name": "congenital sideroblastic anemia-B-cell immunodeficiency-periodic fever-developmental delay syndrome",
+        "score": 0.5699
+      },
+      {
+        "id": "MONDO_0018906",
+        "name": "follicular lymphoma",
+        "score": 0.5668
+      },
+      {
+        "id": "MONDO_0018876",
+        "name": "mantle cell lymphoma",
+        "score": 0.5613
+      },
+      {
+        "id": "MONDO_0014850",
+        "name": "retinitis pigmentosa and erythrocytic microcytosis",
+        "score": 0.5094
+      },
+      {
+        "id": "MONDO_0005046",
+        "name": "immune system disorder",
+        "score": 0.5037
+      },
+      {
+        "id": "MONDO_0002280",
+        "name": "anemia",
+        "score": 0.4881
+      },
+      {
+        "id": "MONDO_0003847",
+        "name": "hereditary disease",
+        "score": 0.4705
+      }
+    ]
+  },
+  "DDB1": {
+    "ensembl_id": "ENSG00000167986",
+    "approved_name": "damage specific DNA binding protein 1",
+    "pLI": 1,
+    "LOEUF": 0.2005,
+    "oe_lof": 0.1352,
+    "obs_lof": 18,
+    "exp_lof": 133.12,
+    "mis_z": 7.0471,
+    "oe_mis": 0.5674,
+    "syn_z": -0.7496,
+    "tractability_positive": [
+      "SM:Approved Drug",
+      "SM:Structure with Ligand",
+      "SM:High-Quality Ligand",
+      "SM:High-Quality Pocket",
+      "PR:UniProt Ubiquitination",
+      "PR:Database Ubiquitination",
+      "PR:Half-life Data",
+      "PR:Small Molecule Binder"
+    ],
+    "safety_liabilities_count": 0,
+    "safety_liabilities": [],
+    "associated_diseases_total": 376,
+    "top_associated_diseases": [
+      {
+        "id": "MONDO_0859169",
+        "name": "White-Kernohan syndrome",
+        "score": 0.6514
+      },
+      {
+        "id": "MONDO_0009693",
+        "name": "plasma cell myeloma",
+        "score": 0.6071
+      },
+      {
+        "id": "MONDO_0018906",
+        "name": "follicular lymphoma",
+        "score": 0.5658
+      },
+      {
+        "id": "MONDO_0018881",
+        "name": "myelodysplastic syndrome",
+        "score": 0.5631
+      },
+      {
+        "id": "MONDO_0018876",
+        "name": "mantle cell lymphoma",
+        "score": 0.5511
+      },
+      {
+        "id": "MONDO_0005046",
+        "name": "immune system disorder",
+        "score": 0.503
+      },
+      {
+        "id": "MONDO_0002280",
+        "name": "anemia",
+        "score": 0.4869
+      },
+      {
+        "id": "MONDO_0005559",
+        "name": "neurodegenerative disease",
+        "score": 0.4496
+      },
+      {
+        "id": "MONDO_0018905",
+        "name": "diffuse large B-cell lymphoma",
+        "score": 0.415
+      },
+      {
+        "id": "MONDO_0017604",
+        "name": "marginal zone lymphoma",
+        "score": 0.3973
+      }
+    ]
+  },
+  "CUL4A": {
+    "ensembl_id": "ENSG00000139842",
+    "approved_name": "cullin 4A",
+    "pLI": 1,
+    "LOEUF": 0.2545,
+    "oe_lof": 0.1675,
+    "obs_lof": 16,
+    "exp_lof": 95.49,
+    "mis_z": 4.5562,
+    "oe_mis": 0.651,
+    "syn_z": -0.8526,
+    "tractability_positive": [
+      "SM:Approved Drug",
+      "SM:High-Quality Ligand",
+      "SM:High-Quality Pocket",
+      "PR:UniProt Ubiquitination",
+      "PR:Database Ubiquitination",
+      "PR:Half-life Data",
+      "PR:Small Molecule Binder"
+    ],
+    "safety_liabilities_count": 0,
+    "safety_liabilities": [],
+    "associated_diseases_total": 490,
+    "top_associated_diseases": [
+      {
+        "id": "MONDO_0009693",
+        "name": "plasma cell myeloma",
+        "score": 0.6129
+      },
+      {
+        "id": "MONDO_0018906",
+        "name": "follicular lymphoma",
+        "score": 0.5658
+      },
+      {
+        "id": "MONDO_0018881",
+        "name": "myelodysplastic syndrome",
+        "score": 0.5627
+      },
+      {
+        "id": "MONDO_0018876",
+        "name": "mantle cell lymphoma",
+        "score": 0.5506
+      },
+      {
+        "id": "MONDO_0005046",
+        "name": "immune system disorder",
+        "score": 0.503
+      },
+      {
+        "id": "MONDO_0002280",
+        "name": "anemia",
+        "score": 0.488
+      },
+      {
+        "id": "MONDO_0018905",
+        "name": "diffuse large B-cell lymphoma",
+        "score": 0.4116
+      },
+      {
+        "id": "MONDO_0007256",
+        "name": "hepatocellular carcinoma",
+        "score": 0.3986
+      },
+      {
+        "id": "MONDO_0017604",
+        "name": "marginal zone lymphoma",
+        "score": 0.3973
+      },
+      {
+        "id": "MONDO_0005100",
+        "name": "systemic sclerosis",
+        "score": 0.3922
+      }
+    ]
+  },
+  "CUL4B": {
+    "ensembl_id": "ENSG00000158290",
+    "approved_name": "cullin 4B",
+    "pLI": 1,
+    "LOEUF": 0.0686,
+    "oe_lof": 0.0145,
+    "obs_lof": 1,
+    "exp_lof": 69.2,
+    "mis_z": 5.2445,
+    "oe_mis": 0.5135,
+    "syn_z": -0.549,
+    "tractability_positive": [
+      "SM:Structure with Ligand",
+      "PR:UniProt Ubiquitination",
+      "PR:Database Ubiquitination",
+      "PR:Half-life Data"
+    ],
+    "safety_liabilities_count": 0,
+    "safety_liabilities": [],
+    "associated_diseases_total": 217,
+    "top_associated_diseases": [
+      {
+        "id": "MONDO_0010306",
+        "name": "X-linked intellectual disability, Cabezas type",
+        "score": 0.8132
+      },
+      {
+        "id": "Orphanet_85289",
+        "name": "X-linked intellectual disability, Vitale type",
+        "score": 0.6947
+      },
+      {
+        "id": "MONDO_0003847",
+        "name": "hereditary disease",
+        "score": 0.5011
+      },
+      {
+        "id": "HP_0001249",
+        "name": "Intellectual disability",
+        "score": 0.4689
+      },
+      {
+        "id": "HP_0001250",
+        "name": "Seizure",
+        "score": 0.4618
+      },
+      {
+        "id": "MONDO_0020119",
+        "name": "X-linked syndromic intellectual disability",
+        "score": 0.3738
+      },
+      {
+        "id": "HP_0001263",
+        "name": "Global developmental delay",
+        "score": 0.3436
+      },
+      {
+        "id": "HP_0004322",
+        "name": "Short stature",
+        "score": 0.34
+      },
+      {
+        "id": "HP_0001999",
+        "name": "Abnormal facial shape",
+        "score": 0.34
+      },
+      {
+        "id": "MONDO_0010574",
+        "name": "syndromic X-linked intellectual disability 5",
+        "score": 0.2661
+      }
+    ]
+  }
+}

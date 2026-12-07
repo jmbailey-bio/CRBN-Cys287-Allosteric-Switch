@@ -1,0 +1,11 @@
+# Local-only outreach draft (NEVER publish to GitHub or Zenodo)
+PI_Outreach_Email_Draft.md
+
+# Local caches & temporary build artifacts
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.meta.pdf
+*.tmp

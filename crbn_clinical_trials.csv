@@ -1,0 +1,11 @@
+agent,modality,target_neosubstrate,total_trials,active_trials,recruiting_trials,completed_trials,phase3_trials,max_phase,cumulative_planned_enrollment,primary_indications,phase3_nct_ids
+Iberdomide,CRBN CELMoD (Molecular Glue),IKZF1 / IKZF3,56,35,16,12,6,Phase 3,8859,Multiple Myeloma (27); Refractory Multiple Myeloma (5); Healthy Volunteers (4),NCT04934475; NCT04975997; NCT05558319; NCT05827016; NCT06216158; NCT07624513
+Mezigdomide,CRBN CELMoD (Molecular Glue),IKZF1 / IKZF3,32,19,13,8,2,Phase 3,4263,Multiple Myeloma (11); Healthy Volunteers (3); Myeloma Multiple (2),NCT05519085; NCT05552976
+Golcadomide,CRBN CELMoD (Molecular Glue),IKZF1 / IKZF3,27,21,10,5,2,Phase 3,3705,"Lymphoma, Non-Hodgkin (3); Non-Hodgkin Lymphoma (2); Follicular Lymphoma (2)",NCT06356129; NCT06911502
+Cemsidomide,CRBN CELMoD (Molecular Glue),IKZF1 / IKZF3,3,3,2,0,0,Phase 2,384,"Multiple Myeloma (2); Lymphoma, Non-Hodgkin's (1); Multiple Myeloma (MM) (1)",None
+Vepdegestrant (ARV-471),CRBN PROTAC (Heterobifunctional),ER-alpha (ESR1),26,9,4,14,3,Phase 4,6881,Breast Cancer (10); Healthy (7); Healthy Participants (4),NCT05654623; NCT05909397; NCT07965841
+BGB-16673,CRBN PROTAC (Heterobifunctional),BTK,13,11,8,2,3,Phase 3,2095,Chronic Lymphocytic Leukemia (6); Small Lymphocytic Lymphoma (4); B-cell Malignancy (3),NCT06846671; NCT06970743; NCT06973187
+NX-5948 (Bexobrutideg),CRBN PROTAC (Heterobifunctional),BTK,7,4,4,3,1,Phase 3,1705,Healthy Volunteer (2); Chronic Lymphocytic Leukemia (CLL) (2); Small Lymphocytic Lymphoma (SLL) (2),NCT07516093
+KT-474,CRBN PROTAC (Heterobifunctional),IRAK4,3,0,0,1,0,Phase 2,294,Hidradenitis Suppurativa (2); Atopic Dermatitis (2); Healthy Volunteer (1),None
+BMS-986365,CRBN Ligand-Directed Degrader,AR (Androgen Receptor),6,2,0,3,1,Phase 3,1246,Healthy Volunteers (2); Metastatic Castration-resistant Prostate Cancer (1); Healthy Participants (1),NCT06764485
+UNIQUE_DEDUPLICATED_TOTAL,All 9 Agents Deduplicated (173 raw agent-matches; 6 cross-agent overlaps),"IKZF1/3, ER-alpha, BTK, IRAK4, AR",167,100,55,46,18,Phase 4,28226,Multiple Myeloma (38); Healthy Volunteers (14); Breast Cancer (10),18 unique Ph3/4 NCTs (incl. Ph4 rollover NCT07965841)

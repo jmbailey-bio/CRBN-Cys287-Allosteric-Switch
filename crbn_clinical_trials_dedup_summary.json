@@ -1,0 +1,56 @@
+{
+  "raw_agent_record_matches": 173,
+  "unique_nct_total": 167,
+  "overlapping_nct_count": 6,
+  "overlapping_ncts": {
+    "NCT03310619": [
+      "Iberdomide",
+      "Golcadomide"
+    ],
+    "NCT04884035": [
+      "Iberdomide",
+      "Golcadomide"
+    ],
+    "NCT05169515": [
+      "Iberdomide",
+      "Golcadomide"
+    ],
+    "NCT05539976": [
+      "Iberdomide",
+      "Mezigdomide"
+    ],
+    "NCT06121843": [
+      "Iberdomide",
+      "Mezigdomide"
+    ],
+    "NCT06892522": [
+      "Iberdomide",
+      "Mezigdomide"
+    ]
+  },
+  "study_types": {
+    "INTERVENTIONAL": 164,
+    "EXPANDED_ACCESS": 2,
+    "OBSERVATIONAL": 1
+  },
+  "active_trials": 100,
+  "recruiting_trials": 55,
+  "completed_trials": 46,
+  "terminated_withdrawn_suspended": 17,
+  "phase3_4_unique_trials": 18,
+  "phase4_details": [
+    {
+      "nctId": "NCT07965841",
+      "briefTitle": "A Continuation Study of Study Medicine Called Vepdegestrant for Participants Enrolled in Pfizer Sponsored Studies Earlier.",
+      "status": "NOT_YET_RECRUITING",
+      "studyType": "INTERVENTIONAL",
+      "enrollment": 60
+    }
+  ],
+  "unique_enrollment_total": 28226,
+  "unique_enrollment_actual": 8546,
+  "unique_enrollment_estimated": 19680,
+  "unique_enrollment_interventional_only": 28216,
+  "healthy_volunteer_condition_pk_studies": 37,
+  "healthy_volunteer_eligible_studies": 43
+}
